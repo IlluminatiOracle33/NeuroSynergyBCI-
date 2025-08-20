@@ -1,6 +1,18 @@
-# NeuroSynergyBCI-
-NeuroSynergy BCI is an advanced brain-computer interface combining implantable neural sensors with a wearable AR device and cloud AI. It offers secure, real-time cognitive support, adaptive therapy, and robust forensic logging for privacy and safety in neuropsychiatric treatment.
+  ⚠️Attention⚠️ The Repository you have attempted to view has been security assigned to the status of  private access only.
+    Do to the sensitive nature of this project,only specialized authorization by the owner of this  GitHub repository shall access be made available. 
+If you would please send any inquiries to the following email address,
 
+ IlluminatOfficial.Org2025@outlook.com
+ 
+ Please have ready to include any and all documentation and or professional credentials that can positively reinforce your identity and affiliate claims.As well as your interest in this project or any project attached as described in the information following this announcement.Please Note: Failure to provide needed credentials will be grounds for refused access beyond this point as well as your IP address and any other attached information being determined as potentially hostile and catagorized as such. Furthermore this determinaton may result in applicant being permanently barred from any future project involvement.This is to assure the security of this project and the security of any personnel attached to this project. Remember failure to provide proper documentation and or qualifing credentials will result in receiving a Refusal of entry response from the security enforcement agency attached to the above mentioned Organization. Thank you for understanding and respecting the sensitivity of this engagement.  
+------&--------------------------------------------
+   
+#NeuroSynergyBCI
+
+Welcome to NeuroSynergy BCI. 
+NeuroSynergyBCI Systems is an advanced brain-computer interface combining implantable neural sensors with a wearable AR device and cloud AI. It offers secure, real-time cognitive support, adaptive therapy, and robust forensic logging for privacy and safety in neuropsychiatric treatment.
+Please,take a moment to take a peek at what is in store for the advancement of humanity. This isn't a future concept of tomorrow, this is reality today. 
+And we welcome you to join us in this game changing advancement into the world of advanced Neurological applications. Thank you for your interests in this project and others like it. We have dedicated thousands of hours in research and development to this project and have pulled out all the stops to bring a robust neuro-enhancment system to the area of Neuroscience in hopes that it may provide a new highly advanced form of clinical treatment for those who may be suffering from a wide array of severe neurological conditions. The future is now. Embrace the call for Neurological Advancements, as we have surely answered the call with this innovation and modern medical marvel...
 
 ------------
 
